@@ -1,0 +1,29 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Archivos del sistema y cachés
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencias y entornos virtuales
+node_modules/
+.venv/
+venv/
+env/
+
+# Compilaciones y temporales
+dist/
+build/
+*.log
+
+# Archivos compilados de Java
+*.class
+
+# Archivos del sistema
+Thumbs.db
