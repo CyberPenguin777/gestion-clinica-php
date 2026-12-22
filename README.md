@@ -1,6 +1,15 @@
 # Gestión clínica en PHP
 
-El personal de una clínica puede corregir el teléfono de un paciente o buscar a un especialista desde el navegador. Tras iniciar sesión, los formularios permiten editar los registros de MySQL sin escribir consultas SQL.
+El personal de una clínica puede corregir el teléfono de un paciente o buscar a un especialista desde el navegador. En la instalación local, los formularios permiten editar los registros de MySQL sin escribir consultas SQL.
+
+[Probar la aplicación](https://gestion-clinica-php.onrender.com/)
+
+La demo abre directamente con datos ficticios. Cada sesión conserva sus propios cambios. Usa «Restablecer datos de ejemplo» para empezar de nuevo y evita ingresar información real.
+
+| Pacientes | Especialistas |
+| :---: | :---: |
+| [![Lista de pacientes](capturas/vista.png)](https://gestion-clinica-php.onrender.com/) | [![Directorio de especialistas](capturas/especialistas.png)](https://gestion-clinica-php.onrender.com/?vista=especialistas) |
+
 
 ## Configuración local
 
