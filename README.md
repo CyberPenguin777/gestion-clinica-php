@@ -4,6 +4,8 @@ El personal de una clínica puede corregir el teléfono de un paciente o buscar 
 
 [Probar la aplicación](https://gestion-clinica-php.onrender.com/)
 
+Tras un periodo de inactividad, Render puede tardar cerca de un minuto en iniciar la aplicación. Deja la pestaña abierta mientras carga.
+
 La demo abre directamente con datos ficticios. Cada sesión conserva sus propios cambios. Usa «Restablecer datos de ejemplo» para empezar de nuevo y evita ingresar información real.
 
 | Pacientes | Especialistas |
